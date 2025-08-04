@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sample Web page
+  </title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #section {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="section">
+    <h1>WELCOME</h1>
+    <button onclick="loveResponse()">Sample B1</button>
+    <button onclick="noLoveResponse()">Sample B2</button>
+  </div>
+
+  <script>
+    function loveResponse() {
+      document.getElementById("section").innerHTML = `
+        <h1>Success</h1>
+        <p>Inow you can go back 😍</p>
+        <button onclick="goHome()">Back to Homepage</button>
+      `;
+    }
+
+    function noLoveResponse() {
+      document.getElementById("section").innerHTML = `
+        <h1>Success!</h1>
+        <p>pressBack to home page</p>
+        <button onclick="goHome()">Go Back to Homepage</button>
+      `;
+    }
+
+    function goHome() {
+      document.getElementById("section").innerHTML = `
+        <h1>Welcome</h1>
+        <button onclick="loveResponse()">Sample B1</button>
+        <button onclick="noLoveResponse()">Sample B2</button>
+      `;
+    }
+  </script>
+
+</body>
+</html>
